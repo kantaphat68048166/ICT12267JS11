@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>68048166 Kantaphat Mailueang</title>
+</head>
+<style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      text-align: center;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px;
+      
+    }
+
+    .image-grid {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    .image-grid img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+            
+    }
+
+     /* เพิ่มการตกแต่งให้กับปุ่ม */
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+      margin: 10px;
+      transition: background-color 0.3s ease;
+    }
+    
+    button:hover {
+      opacity: 0.4;
+    }
+    .red-btn {
+        background-color: #ff9999;
+        color: white;
+    }
+    .green-btn {
+        background-color: #99d999;
+        color: white;
+    }
+    .blue-btn {
+        background-color: #3399ff;
+        color: white;
+    }
+</style>
+<body>
+<div class="container">
+    <h1>JavaScript Basic</h1>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Qui praesentium rerum deserunt ipsam! Corporis est nobis quibusdam et recusandae harum cum rem quo, provident dolor? Quas omnis dignissimos eius commodi?</p>
+        
+    <div class="image-grid">
+        <img src="rollover/img1.jpg" alt="">
+        <img src="rollover/img2.jpg" alt="">
+        <img src="rollover/img3.jpg" alt="">
+        <img src="rollover/img4.jpg" alt="">
+    </div>
+    
+    <button onclick="changeColor('red')">สีแดง</button>
+    <button onclick="changeColor('green')">สีเขียว</button>
+    <button onclick="changeColor('blue')">สีฟ้า</button>
+
+    <script>
+        window.alert("แจ้งเตือน");
+        function changeColor(color){
+            // window.document.bgColor=color;
+            document.bgColor=color;
+        }
+    </script>
+</div>
+</body>
+</html>
